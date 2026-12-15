@@ -1,3 +1,7 @@
+Nisha Zafran 23i3023
+Tanees Fatima 23i3003
+
+
 # 502 - Cute Card Game (React Native + Expo)
 
 Setup:
@@ -7,3 +11,4 @@ Setup:
 4. npm install firebase
 5. Put your Firebase keys in src/firebase.js
 6. npx expo start  (scan QR with Expo Go)
+
